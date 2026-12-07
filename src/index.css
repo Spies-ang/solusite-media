@@ -1084,3 +1084,11 @@ html { scroll-padding-top: 96px; }
   .section-cta { margin-top: 28px; }
   .section-cta .btn { width: 100%; justify-content: center; }
 }
+
+/* Active page tab in the top bar */
+.nav-cta.is-active { background: var(--accent); color: #0B0A14; border-color: var(--accent); }
+@media (max-width: 480px) {
+  nav.site-nav .nav-brand span { font-size: 11px; }
+  nav.site-nav > div { gap: 6px !important; }
+  nav.site-nav .nav-cta { padding: 6px 9px; font-size: 10px; }
+}
