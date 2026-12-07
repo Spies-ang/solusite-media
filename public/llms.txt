@@ -2,11 +2,24 @@
 
 > Independent web design studio in Pretoria, South Africa. Fixed-price websites for service businesses — built before you pay, delivered in days.
 
-Solusite Media is a one-person studio run by Ian Spies. We build complete working website demos for South African service businesses (architects, attorneys, B&Bs, driving schools, photographers, interior designers) before any money changes hands. Pricing is a flat R5,000 build plus R700/month for hosting, SEO, edits and support.
+Solusite Media is a Pretoria studio run by Ian Spies. 103 websites built for South African businesses (salons, restaurants, guesthouses, venues, groomers, online stores). We build a complete working website demo before any money changes hands.
+
+## Website pricing
+- Starter: R2,500 once-off — one-page site, connected to the client's own domain/host. No domain, hosting or email.
+- Business: R8,500 once-off — up to 7 pages, free domain, 1 year hosting, professional email, two updates a month for 12 months.
+- Monthly: R2,500 to start, then R750/month — domain, email, hosting and support.
+
+## Social media & marketing (monthly, confirmed by quote)
+- Manage: R3,500 — manage existing pages, no content creation.
+- Grow: R5,500 — small content package, multiple platforms, posting and client interaction.
+- Full Media House: R12,800 — full content creation, all platforms, client interaction, reporting.
+- Enterprise: quoted — website development plus social media together.
 
 ## Pages
 
 - [Home](/): Overview of services, recent work, process, pricing, and contact.
+- [Marketing](/marketing): Social media management, content creation and SEO packages.
+- [Pricing guide](/pricing-guide): How much a website costs in South Africa.
 - [Refer & Earn](/referral): Referral programme — R1,500 cash for every referred business that signs up.
 
 ## Contact

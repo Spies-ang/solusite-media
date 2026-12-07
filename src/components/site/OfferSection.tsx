@@ -1,15 +1,31 @@
 const pricingOptions = [
   {
-    heading: "Once-off",
-    price: "R6500",
-    priceSub: "",
+    heading: "Starter",
+    price: "R2,500",
+    priceSub: "once-off",
     details: [
-      "Pay R2500 to start and the rest once the site is done and you are happy",
-      "Free domain included",
-      "Professional email included",
-      "Your website live for a full year",
+      "A clean, mobile-friendly one-page website",
+      "WhatsApp, call and email buttons built in",
+      "Basic Google setup so you can be found",
+      "Handed over and connected to the domain or host you choose",
+      "No domain, hosting or email included — perfect if you already have them",
     ],
-    cta: "Get started",
+    cta: "Start small",
+    href: "#contact",
+  },
+  {
+    heading: "Business",
+    price: "R8,500",
+    priceSub: "once-off · most popular",
+    details: [
+      "Up to 7 pages, written and designed for your business",
+      "Free .co.za domain and hosting for a full year",
+      "Professional email address included",
+      "Two content updates every month for 12 months",
+      "Google Business Profile, Search Console and SEO setup",
+      "Pay R2,500 to start and the rest once you're happy",
+    ],
+    cta: "Get the full package",
     href: "#contact",
   },
   {
@@ -17,9 +33,10 @@ const pricingOptions = [
     price: "R750",
     priceSub: "per month",
     details: [
-      "R2500 to start",
+      "R2,500 to start",
       "Free domain included",
       "Professional email included",
+      "Hosting, updates and support handled for you",
       "Continue for as long as you like, month to month",
     ],
     cta: "Get started",
@@ -62,6 +79,10 @@ const OfferSection = () => (
           </div>
         ))}
       </div>
+
+      <p className="section-lede" style={{ marginTop: 40 }}>
+        Need people to actually see it? <a href="/marketing" style={{ color: "var(--accent)" }}>See social media &amp; marketing packages →</a>
+      </p>
     </div>
   </section>
 );

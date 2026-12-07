@@ -31,7 +31,7 @@ const Referral = () => (
           <em>Earn R1,500.</em>
         </h1>
         <p className="hero-sub">
-          If someone you refer signs up for a Solusite Media website build, we send you R1,500 cash. No catch, no cap on referrals.
+          If someone you refer signs up for a Solusite Media website or marketing package, we send you R1,500 cash. No catch, no cap on referrals.
         </p>
         <div className="hero-actions">
           <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
@@ -56,7 +56,7 @@ const Referral = () => (
           <div className="process-step">
             <span className="process-num">02 — We pitch</span>
             <h3>We do the work</h3>
-            <p>We reach out, build them a demo, pitch them.</p>
+            <p>We reach out, build them a free working demo and show it to them. No pressure on you or them.</p>
           </div>
           <div className="process-step" style={{ borderRight: "none" }}>
             <span className="process-num">03 — You get paid</span>
@@ -74,7 +74,7 @@ const Referral = () => (
           Local SA service businesses <em>running on word-of-mouth.</em>
         </h2>
         <p className="section-lede">
-          Salons, attorneys, architects, B&amp;Bs, accountants, photographers, anyone running word-of-mouth who'd benefit from a proper online presence. If you've used a business that has no website or a terrible one, refer them.
+          Salons, restaurants, guesthouses, venues, groomers, tradespeople — anyone running on word-of-mouth who'd benefit from a proper online presence. If you've used a business that has no website or a terrible one, refer them.
         </p>
       </div>
     </section>

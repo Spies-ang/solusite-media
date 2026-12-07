@@ -70,7 +70,7 @@ const Hero = () => {
         </h1>
 
         <p className="hero-sub">
-          I build proper websites for South African service businesses — before you pay, at a fixed price, delivered in days. Not weeks. Not months.
+          Websites, social media and SEO for South African businesses. I build your site before you pay, at a fixed price, delivered in days — then help customers actually find you.
         </p>
 
         <div className="hero-actions">

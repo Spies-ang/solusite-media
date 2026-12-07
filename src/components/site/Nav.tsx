@@ -11,6 +11,7 @@ const Nav = () => {
         <span style={{ color: "var(--fg-faint)" }}>— Ian Spies</span>
       </Link>
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        <Link to="/marketing" className="nav-cta">Marketing</Link>
         <Link to="/referral" className="nav-cta">Refer & Earn</Link>
         <a href={onHome ? "#contact" : "/#contact"} className="nav-cta">Get in touch</a>
       </div>
