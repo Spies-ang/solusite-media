@@ -13,7 +13,7 @@ const Nav = () => {
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
         <Link to="/marketing" className="nav-cta">Marketing</Link>
         <Link to="/referral" className="nav-cta">Refer & Earn</Link>
-        <a href={onHome ? "#contact" : "/#contact"} className="nav-cta">Get in touch</a>
+        <a href={onHome ? "#contact" : "/#contact"} className="nav-cta nav-contact">Get in touch</a>
       </div>
     </nav>
   );

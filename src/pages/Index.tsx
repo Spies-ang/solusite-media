@@ -8,12 +8,18 @@ import OfferSection from "@/components/site/OfferSection";
 import WhoForSection from "@/components/site/WhoForSection";
 import ContactSection from "@/components/site/ContactSection";
 import Footer from "@/components/site/Footer";
+import ClientMarquee from "@/components/site/ClientMarquee";
+import WhatsAppFloat from "@/components/site/WhatsAppFloat";
+import { useReveal } from "@/hooks/use-reveal";
 
-const Index = () => (
+const Index = () => {
+  useReveal();
+  return (
   <>
     <Nav />
     <main>
       <Hero />
+      <ClientMarquee />
       <ProblemSection />
       <WorkSection />
       <ReviewsSection />
@@ -23,7 +29,9 @@ const Index = () => (
       <ContactSection />
     </main>
     <Footer />
+    <WhatsAppFloat />
   </>
-);
+  );
+};
 
 export default Index;

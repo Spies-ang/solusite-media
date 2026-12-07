@@ -6,3 +6,6 @@
 - [x] New marketing & social media page: R3,500 / R5,500 / R12,800 / Enterprise quote
 - [x] Refresh homepage + referral wording
 - [x] SEO + AEO upgrade (keywords, FAQ, sitemap, llms.txt)
+- [x] Redesign: bolder colours, fonts, motion, conversion boosters
+- [x] Check client-site footers (none link back to Solusite)
+- [ ] Check Google Business Profile (waiting on you to connect your Google account)

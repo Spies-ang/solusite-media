@@ -1,5 +1,7 @@
 import Nav from "@/components/site/Nav";
 import Footer from "@/components/site/Footer";
+import WhatsAppFloat from "@/components/site/WhatsAppFloat";
+import { useReveal } from "@/hooks/use-reveal";
 import { Helmet } from "react-helmet-async";
 
 const wa = (pkg: string) =>
@@ -56,7 +58,9 @@ const faqs = [
   ["Where do you work?", "Based in Pretoria and working with businesses across South Africa. Final scope and any travel for content shoots are confirmed by quote."],
 ];
 
-const Marketing = () => (
+const Marketing = () => {
+  useReveal();
+  return (
   <>
     <Helmet>
       <title>Social Media Management & Marketing Packages South Africa | Solusite Media</title>
@@ -136,7 +140,9 @@ const Marketing = () => (
       </section>
     </main>
     <Footer />
+    <WhatsAppFloat />
   </>
 );
+};
 
 export default Marketing;
