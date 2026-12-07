@@ -47,9 +47,9 @@ const pricingOptions = [
 const OfferSection = () => (
   <section id="offer">
     <div className="container">
-      <div className="section-label">
+      <h2 className="section-label">
         <span>04 — Pricing</span>
-      </div>
+      </h2>
 
       <div className="pricing-grid">
         {pricingOptions.map((option) => (

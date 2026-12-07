@@ -16,7 +16,7 @@ const WhoForSection = () => (
             <li>You run a <strong>service-based business</strong> in South Africa — B&amp;B, architect, catering, photographer, driving school, salon, event venue, tradesperson.</li>
             <li>You've been meaning to get a website for <strong>months</strong>, maybe <strong>years</strong>.</li>
             <li>You're tired of losing bookings to Booking.com, Airbnb, or competitors who show up on Google.</li>
-            <li>You want <strong>one person</strong> to handle the whole thing — not an agency that passes you around.</li>
+            <li>You want <strong>one team</strong> to handle the whole thing — not an agency that passes you around.</li>
           </ul>
         </div>
         <div className="whofor">

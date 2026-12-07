@@ -16,7 +16,8 @@ const NotFound = () => {
         <meta name="description" content="The page you're looking for doesn't exist. Head back to Solusite Media — web design in Pretoria." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://solusitemedia.co.za${location.pathname}`} />
-        <meta property="og:title" content="Page Not Found | Solusite Media" />
+        <meta property="og:type" content="website" />
+      <meta property="og:title" content="Page Not Found | Solusite Media" />
         <meta property="og:description" content="The page you're looking for doesn't exist." />
         <meta property="og:url" content={`https://solusitemedia.co.za${location.pathname}`} />
       </Helmet>

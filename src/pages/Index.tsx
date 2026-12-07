@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import Nav from "@/components/site/Nav";
 import Hero from "@/components/site/Hero";
 import ProblemSection from "@/components/site/ProblemSection";
@@ -16,6 +17,7 @@ const Index = () => {
   useReveal();
   return (
   <>
+    <Helmet><link rel="canonical" href="https://solusitemedia.co.za/" /><meta property="og:type" content="website" /></Helmet>
     <Nav />
     <main>
       <Hero />

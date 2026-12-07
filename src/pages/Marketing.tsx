@@ -1,12 +1,9 @@
+import ContactSection from '@/components/site/ContactSection';
 import Nav from "@/components/site/Nav";
 import Footer from "@/components/site/Footer";
 import WhatsAppFloat from "@/components/site/WhatsAppFloat";
 import { useReveal } from "@/hooks/use-reveal";
 import { Helmet } from "react-helmet-async";
-
-const wa = (pkg: string) =>
-  "https://wa.me/27662698553?text=" +
-  encodeURIComponent(`Hi Solusite Media, I'm interested in the ${pkg} social media package.`);
 
 const packages = [
   {
@@ -46,7 +43,7 @@ const packages = [
       "Website development and social media under one roof",
       "SEO, Google and social working together",
       "Built around your business and locations",
-      "One person accountable for everything",
+      "One team accountable for everything",
     ],
   },
 ];
@@ -66,6 +63,7 @@ const Marketing = () => {
       <title>Social Media Management & Marketing Packages South Africa | Solusite Media</title>
       <meta name="description" content="Social media management, content creation and SEO packages for South African businesses from R3,500/month. Pretoria-based Solusite Media — manage, grow, or full media house." />
       <link rel="canonical" href="https://solusitemedia.co.za/marketing" />
+      <meta property="og:type" content="website" />
       <meta property="og:title" content="Social Media & Marketing Packages | Solusite Media" />
       <meta property="og:description" content="Social media management and content creation from R3,500/month for South African businesses." />
       <meta property="og:url" content="https://solusitemedia.co.za/marketing" />
@@ -92,7 +90,7 @@ const Marketing = () => {
           </p>
           <div className="hero-actions">
             <a href="#packages" className="btn btn-primary">See packages <span className="btn-arrow">→</span></a>
-            <a href={wa("marketing")} target="_blank" rel="noreferrer" className="btn btn-secondary">Get a quote</a>
+            <a href="#contact" className="btn btn-secondary">Get a quote</a>
           </div>
         </div>
       </section>
@@ -100,7 +98,7 @@ const Marketing = () => {
       <section id="packages">
         <div className="container">
           <h2 className="section-label" style={{ margin: 0 }}><span>Monthly marketing packages</span></h2>
-          <div className="pricing-grid" style={{ marginTop: 32, gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" }}>
+          <div className="pricing-grid marketing-pricing-grid" style={{ marginTop: 32 }}>
             {packages.map((p) => (
               <div className="pricing-card" key={p.heading}>
                 <div className="pricing-card-header">
@@ -115,7 +113,7 @@ const Marketing = () => {
                     <li key={d}><span className="pricing-check">✓</span><span>{d}</span></li>
                   ))}
                 </ul>
-                <a href={wa(p.heading)} target="_blank" rel="noreferrer" className="btn btn-primary pricing-cta">
+                <a href="#contact" className="btn btn-primary pricing-cta">
                   {p.price === "Quote" ? "Request a quote" : "Ask about this"} <span className="btn-arrow">→</span>
                 </a>
               </div>
@@ -129,7 +127,7 @@ const Marketing = () => {
 
       <section>
         <div className="container">
-          <div className="section-label">Questions</div>
+          <h2 className="section-label">Questions</h2>
           {faqs.map(([q, a]) => (
             <div key={q} style={{ padding: "24px 0", borderBottom: "1px solid var(--line)" }}>
               <h3 style={{ fontFamily: "var(--display)", fontWeight: 300, fontSize: 24, marginBottom: 8 }}>{q}</h3>
@@ -138,6 +136,7 @@ const Marketing = () => {
           ))}
         </div>
       </section>
+      <ContactSection />
     </main>
     <Footer />
     <WhatsAppFloat />

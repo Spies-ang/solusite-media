@@ -1,3 +1,5 @@
+import EnquiryForm from './EnquiryForm';
+
 const ContactSection = () => (
   <section id="contact">
     <div className="container">
@@ -5,11 +7,11 @@ const ContactSection = () => (
         <div className="section-label" style={{ justifyContent: "center" }}>
           <span>Get in touch</span>
         </div>
-        <h2>Let's have<br />a <em>quick chat.</em></h2>
-        <p>WhatsApp or email. We'll come back within a few hours. Usually much faster.</p>
+        <h2>Tell us what<br /><em>you have in mind.</em></h2>
+        <EnquiryForm />
 
         <div className="contact-methods">
-          <a href="https://wa.me/27662698553" target="_blank" rel="noopener" className="btn btn-primary">
+          <a href="https://wa.me/27662698553" target="_blank" rel="noopener" className="btn btn-secondary">
             WhatsApp us <span className="btn-arrow">→</span>
           </a>
           <a href="mailto:solusitemedia@gmail.com" className="btn btn-secondary">

@@ -1,10 +1,7 @@
+import ContactSection from '@/components/site/ContactSection';
 import Nav from "@/components/site/Nav";
 import Footer from "@/components/site/Footer";
 import { Helmet } from "react-helmet-async";
-
-const waHref =
-  "https://wa.me/27662698553?text=" +
-  encodeURIComponent("Hi Solusite Media, I read the pricing guide and want to chat.");
 
 const PricingGuide = () => (
   <>
@@ -20,6 +17,7 @@ const PricingGuide = () => (
         property="og:description"
         content="What a website really costs in South Africa in 2026 — freelancer vs agency vs DIY, and how to avoid surprise fees."
       />
+      <meta property="og:type" content="article" />
       <meta property="og:url" content="https://solusitemedia.co.za/pricing-guide" />
       <meta name="twitter:title" content="Website Design Cost South Africa (2026 Guide)" />
       <meta
@@ -52,7 +50,7 @@ const PricingGuide = () => (
             name: "Are there monthly fees on top of the build cost?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Usually yes — hosting, domain, email, SSL and maintenance. Expect R100–R500 per month with most providers. Solusite Media's once-off plan includes hosting, domain and email free for the first year.",
+              text: "Usually yes — hosting, domain, email, SSL and maintenance. Expect R100–R500 per month with most providers. Solusite Media’s R8,500 Business plan includes domain, hosting and email for the first year. The R2,500 Starter plan is build-only and excludes these services.",
             },
           },
           {
@@ -119,7 +117,7 @@ const PricingGuide = () => (
               <p>A basic template, minimal customisation, generic copy. Usually no strategy, no follow-up, no aftercare. Common issues: slow load times, broken mobile view, no SEO basics.</p>
             </div>
             <div className="process-step">
-              <span className="process-num">R3,000 – R8,000</span>
+              <span className="process-num">R2,500 – R10,000</span>
               <h3>Independent SA developer</h3>
               <p>The sweet spot for most service businesses. A proper custom site, mobile-friendly, with real copy about your business. This is where Solusite Media sits — <strong>R2,500 starter or R8,500 full package</strong>, built before you pay a cent.</p>
             </div>
@@ -134,7 +132,7 @@ const PricingGuide = () => (
               <p>Project managers, strategy workshops, multiple designers and developers. Great for corporates and funded startups. For a local service business it's mostly overhead you're paying for.</p>
             </div>
             <div className="process-step" style={{ borderRight: "none" }}>
-              <span className="process-num">R150,000+</span>
+              <span className="process-num">Quoted by scope</span>
               <h3>E-commerce & custom builds</h3>
               <p>Full online stores, booking systems, member portals, custom integrations. Only worth it if the site is going to directly transact — otherwise you're overspending on features you won't use.</p>
             </div>
@@ -193,7 +191,7 @@ const PricingGuide = () => (
             Fixed price. Built first. <em>Then you decide.</em>
           </h2>
           <p className="section-lede">
-            Most SA quotes want a 50% deposit before a single pixel exists. We build the site first, show it to you live, and only take payment once you're happy. Three options, all flat:
+            We show you a working demo before you commit. The Business package is R2,500 to start and R6,000 once the site is done and you're happy. Choose build-only, a full first-year package, or monthly support:
           </p>
           <div className="pricing-grid">
             <div className="pricing-card">
@@ -204,7 +202,7 @@ const PricingGuide = () => (
                 <li>Connected to the domain or host you choose</li>
                 <li>No domain, hosting or email included</li>
               </ul>
-              <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
+              <a href="#contact" className="btn btn-primary">
                 Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
@@ -217,7 +215,7 @@ const PricingGuide = () => (
                 <li>Professional email included</li>
                 <li>Two updates every month for 12 months</li>
               </ul>
-              <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
+              <a href="#contact" className="btn btn-primary">
                 Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
@@ -232,7 +230,7 @@ const PricingGuide = () => (
                 <li>Professional email included</li>
                 <li>Cancel any month, no lock-in</li>
               </ul>
-              <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
+              <a href="#contact" className="btn btn-primary">
                 Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
@@ -253,7 +251,7 @@ const PricingGuide = () => (
             </div>
             <div className="process-step" style={{ borderRight: "none" }}>
               <h3>Do I need to pay a deposit?</h3>
-              <p>Most SA developers require 50% upfront. We split it 50/50 — half to start, half once the site is live and you're happy with it. If we don't finish, you don't pay the balance.</p>
+              <p>We show you a working demo first. Our R8,500 Business package is R2,500 to start, with the remaining R6,000 due once the site is done and you're happy. The Monthly package starts at R2,500, then R750 per month.</p>
             </div>
             <div className="process-step" style={{ borderRight: "none" }}>
               <h3>What's the cheapest way to get a real website?</h3>
@@ -267,21 +265,7 @@ const PricingGuide = () => (
         </div>
       </section>
 
-      <section id="contact">
-        <div className="container">
-          <div className="contact-inner">
-            <h2>
-              Get a quote in <em>one message.</em>
-            </h2>
-            <p>Tell us about your business. We'll come back with a fixed price and a rough timeline — usually within an hour.</p>
-            <div className="contact-methods">
-              <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
-                WhatsApp us <span className="btn-arrow">→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <ContactSection />
     </main>
     <Footer />
   </>

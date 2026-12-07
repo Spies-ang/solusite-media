@@ -9,3 +9,6 @@
 - [x] Redesign: bolder colours, fonts, motion, conversion boosters
 - [x] Check client-site footers (none link back to Solusite)
 - [ ] Check Google Business Profile (waiting on you to connect your Google account)
+- [x] Review regional pricing and correct pricing-guide inconsistencies
+- [x] Add secure enquiry form and verify stored submission
+- [ ] Check all pages, SEO and security; publish current version
