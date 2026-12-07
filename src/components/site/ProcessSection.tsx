@@ -34,6 +34,9 @@ const ProcessSection = () => (
           <p>Domain, hosting, email — all handled. You don't touch anything technical. It just works.</p>
         </div>
       </div>
+      <div className="section-cta">
+          <a href="#contact" className="btn btn-primary">Get in touch <span className="btn-arrow">→</span></a>
+      </div>
     </div>
   </section>
 );

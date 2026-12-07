@@ -23,11 +23,11 @@ const Index = () => {
       <Hero />
       <ClientMarquee />
       <ProblemSection />
-      <WorkSection />
-      <ReviewsSection />
-      <ProcessSection />
       <OfferSection />
+      <ProcessSection />
+      <WorkSection />
       <WhoForSection />
+      <ReviewsSection />
       <ContactSection />
     </main>
     <Footer />

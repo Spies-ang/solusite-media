@@ -48,7 +48,7 @@ const OfferSection = () => (
   <section id="offer">
     <div className="container">
       <h2 className="section-label">
-        <span>04 — Pricing</span>
+        <span>02 — Pricing</span>
       </h2>
 
       <div className="pricing-grid">

@@ -1075,3 +1075,12 @@ section[aria-label^="Notifications"] { padding: 0 !important; border: 0 !importa
 @media (max-width: 560px) { .marketing-pricing-grid { grid-template-columns: 1fr; } }
 html { scroll-padding-top: 96px; }
 .enquiry-card { scroll-margin-top: 96px; }
+
+/* Inline "Get in touch" CTA under sections */
+.section-cta { margin-top: 40px; display: flex; justify-content: flex-start; }
+@media (max-width: 700px) {
+  /* Keep the phone page short: the fit check is desktop-only */
+  #whofor { display: none; }
+  .section-cta { margin-top: 28px; }
+  .section-cta .btn { width: 100%; justify-content: center; }
+}

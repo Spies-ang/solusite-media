@@ -5,17 +5,6 @@ const works = [
   { num: "002", name: "Villa Barranco", tag: "Restaurant · Waterkloof", url: "https://villa-barranco-solusite.lovable.app" },
   { num: "003", name: "Cutting Crew Hair Studio", tag: "Hair Salon · Riviera, Pretoria", url: "https://cutting-crew-solusite.lovable.app" },
   { num: "004", name: "Ts Group Hatfield Apartments", tag: "Accommodation · Hatfield", url: "https://ts-group-hatfield-solusite.lovable.app" },
-  { num: "005", name: "Belle Vie Boutique Guesthouse", tag: "Guesthouse · Waterkloof Ridge", url: "https://belle-vie-guesthouse-solusite.lovable.app" },
-  { num: "006", name: "90 Aspen Guest House", tag: "Guest House · Centurion", url: "https://aspen-guest-house-solusite.lovable.app" },
-  { num: "007", name: "Reece's Creative Events", tag: "Event Planning · Pretoria", url: "https://reece-creative-events-solusite.lovable.app" },
-  { num: "008", name: "Kataluma Function Venue", tag: "Function Venue · Zwavelpoort", url: "https://kataluma-function-venue-solusite.lovable.app" },
-  { num: "009", name: "Tina's Doggie Salon", tag: "Dog Grooming · Bothasig", url: "https://tinas-doggie-salon-solusite.lovable.app" },
-  { num: "010", name: "Behind the Beautiful Hair", tag: "Colour Specialist · Durbanville", url: "https://behind-the-beautiful-solusite.lovable.app" },
-  { num: "011", name: "Halo Hair Lounge", tag: "Hair Lounge · Illovo, Johannesburg", url: "https://halo-hair-lounge-solusite.lovable.app" },
-  { num: "012", name: "Hidden Beauty", tag: "Beauty Salon · Moreleta Park", url: "https://hidden-beauty-solusite.lovable.app" },
-  { num: "013", name: "Wattie's Pampered Pooches", tag: "Dog Grooming · Magalieskruin", url: "https://watties-pampered-pooches-solusite.lovable.app" },
-  { num: "014", name: "La-Di-Da Hair", tag: "Hair Salon · The Willows", url: "https://ladidah-hair-solusite.lovable.app" },
-  { num: "015", name: "Escape Yoga Studio", tag: "Yoga Studio · The Willows", url: "https://escape-yoga-solusite.lovable.app" },
 ];
 
 const WorkItem = ({ w, previewsEnabled }: { w: typeof works[number]; previewsEnabled: boolean }) => {
@@ -69,7 +58,7 @@ const WorkSection = () => {
     <section id="work">
       <div className="container">
         <h2 className="section-label" style={{ margin: 0 }}>
-          <span>02 — Recent work</span>
+          <span>04 — Recent work</span>
         </h2>
 
         <div className="work-intro">
@@ -78,7 +67,7 @@ const WorkSection = () => {
             <div className="work-count-label">Sites built for SA businesses</div>
           </div>
           <p className="work-intro-text">
-            Restaurants, salons, guesthouses, venues, groomers and online stores. Every site below was built in the last three weeks — as a complete working demo before the client paid a cent.
+            Restaurants, salons, guesthouses, venues, groomers and online stores. A few recent ones below — each built as a complete working demo before the client paid a cent.
           </p>
         </div>
 
@@ -86,6 +75,9 @@ const WorkSection = () => {
           {works.map((w) => (
             <WorkItem key={w.num} w={w} previewsEnabled={previewsEnabled} />
           ))}
+        </div>
+        <div className="section-cta">
+          <a href="#contact" className="btn btn-primary">Get in touch <span className="btn-arrow">→</span></a>
         </div>
       </div>
     </section>

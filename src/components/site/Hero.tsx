@@ -51,7 +51,7 @@ const Hero = () => {
       <div className="container">
         <div className="hero-meta">
           <span className="hero-meta-dot" />
-          <span>Web Design &amp; Marketing Studio · Pretoria, South Africa</span>
+          <span>Web Design &amp; Marketing Studio</span>
           <span className="live-ticker">
             <span className="live-ticker-dot" />
             <span>Last site shipped: 2 hours ago</span>
