@@ -6,11 +6,11 @@ const ContactSection = () => (
           <span>Get in touch</span>
         </div>
         <h2>Let's have<br />a <em>quick chat.</em></h2>
-        <p>WhatsApp or email. I'll come back within a few hours. Usually much faster.</p>
+        <p>WhatsApp or email. We'll come back within a few hours. Usually much faster.</p>
 
         <div className="contact-methods">
           <a href="https://wa.me/27662698553" target="_blank" rel="noopener" className="btn btn-primary">
-            WhatsApp me <span className="btn-arrow">→</span>
+            WhatsApp us <span className="btn-arrow">→</span>
           </a>
           <a href="mailto:solusitemedia@gmail.com" className="btn btn-secondary">
             Send an email

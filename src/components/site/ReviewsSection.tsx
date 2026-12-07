@@ -1,12 +1,12 @@
 const reviews = [
   {
     quote:
-      "We were running everything off a Facebook page and losing enquiries every week. Ian had a full demo site built before we had even spoken properly, and it looked better than sites costing ten times more. Bookings started coming through within the first month. Best business decision we made this year.",
+      "We were running everything off a Facebook page and losing enquiries every week. The Solusite team had a full demo site built before we had even spoken properly, and it looked better than sites costing ten times more. Bookings started coming through within the first month. Best business decision we made this year.",
     source: "Riverbend Function Venue",
   },
   {
     quote:
-      "What sold me was that the website already existed when Ian called. No long briefs, no waiting around. He understood exactly what a driving school needs, set up our online booking, and had us live within days. Learners now find us on Google instead of only by word of mouth.",
+      "What sold me was that the website already existed when Solusite called. No long briefs, no waiting around. They understood exactly what a driving school needs, set up our online booking, and had us live within days. Learners now find us on Google instead of only by word of mouth.",
     source: "Cornerstone Driving Academy",
   },
   {

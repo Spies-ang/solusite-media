@@ -6,7 +6,7 @@ import { Helmet } from "react-helmet-async";
 
 const wa = (pkg: string) =>
   "https://wa.me/27662698553?text=" +
-  encodeURIComponent(`Hi Ian, I'm interested in the ${pkg} social media package.`);
+  encodeURIComponent(`Hi Solusite Media, I'm interested in the ${pkg} social media package.`);
 
 const packages = [
   {

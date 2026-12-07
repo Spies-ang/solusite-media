@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 
 const waHref =
   "https://wa.me/27662698553?text=" +
-  encodeURIComponent("Hi Ian, I read the pricing guide and want to chat.");
+  encodeURIComponent("Hi Solusite Media, I read the pricing guide and want to chat.");
 
 const PricingGuide = () => (
   <>
@@ -30,7 +30,7 @@ const PricingGuide = () => (
         "@context": "https://schema.org",
         "@type": "Article",
         headline: "Website Design Cost South Africa — 2026 Guide",
-        author: { "@type": "Person", name: "Ian Spies" },
+        author: { "@type": "Organization", name: "Solusite Media" },
         publisher: { "@type": "Organization", name: "Solusite Media" },
         mainEntityOfPage: "https://solusitemedia.co.za/pricing-guide",
         inLanguage: "en-ZA",
@@ -205,7 +205,7 @@ const PricingGuide = () => (
                 <li>No domain, hosting or email included</li>
               </ul>
               <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
-                Talk to me <span className="btn-arrow">→</span>
+                Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
             <div className="pricing-card">
@@ -218,7 +218,7 @@ const PricingGuide = () => (
                 <li>Two updates every month for 12 months</li>
               </ul>
               <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
-                Talk to me <span className="btn-arrow">→</span>
+                Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
             <div className="pricing-card">
@@ -233,7 +233,7 @@ const PricingGuide = () => (
                 <li>Cancel any month, no lock-in</li>
               </ul>
               <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
-                Talk to me <span className="btn-arrow">→</span>
+                Talk to us <span className="btn-arrow">→</span>
               </a>
             </div>
           </div>
@@ -273,10 +273,10 @@ const PricingGuide = () => (
             <h2>
               Get a quote in <em>one message.</em>
             </h2>
-            <p>Tell me about your business. I'll come back with a fixed price and a rough timeline — usually within an hour.</p>
+            <p>Tell us about your business. We'll come back with a fixed price and a rough timeline — usually within an hour.</p>
             <div className="contact-methods">
               <a href={waHref} target="_blank" rel="noreferrer" className="btn btn-primary">
-                WhatsApp me <span className="btn-arrow">→</span>
+                WhatsApp us <span className="btn-arrow">→</span>
               </a>
             </div>
           </div>

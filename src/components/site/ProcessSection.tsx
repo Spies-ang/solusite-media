@@ -5,17 +5,17 @@ const ProcessSection = () => (
         <span>03 — How it works</span>
       </div>
       <h2 className="section-heading">
-        I build it first.<br />
+        We build it first.<br />
         <em>Then you decide.</em>
       </h2>
       <p className="section-lede">
-        Most developers quote, invoice, then build. I do it the other way round — you see a finished site before any money changes hands.
+        Most developers quote, invoice, then build. We do it the other way round — you see a finished site before any money changes hands.
       </p>
 
       <div className="process-grid">
         <div className="process-step">
           <span className="process-num">01</span>
-          <h3>I build a demo</h3>
+          <h3>We build a demo</h3>
           <p>Custom-designed for your business. Not a template. Real content, real layout, live link you can open on your phone.</p>
         </div>
         <div className="process-step">
@@ -26,7 +26,7 @@ const ProcessSection = () => (
         <div className="process-step">
           <span className="process-num">03</span>
           <h3>We sort the details</h3>
-          <p>Your real photos, real pricing, real copy. Quick call or exchange. I rebuild it with your actual content.</p>
+          <p>Your real photos, real pricing, real copy. Quick call or exchange. We rebuild it with your actual content.</p>
         </div>
         <div className="process-step">
           <span className="process-num">04</span>

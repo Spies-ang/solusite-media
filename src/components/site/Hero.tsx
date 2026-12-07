@@ -51,7 +51,7 @@ const Hero = () => {
       <div className="container">
         <div className="hero-meta">
           <span className="hero-meta-dot" />
-          <span>Independent Web Developer · Pretoria, South Africa</span>
+          <span>Web Design &amp; Marketing Studio · Pretoria, South Africa</span>
           <span className="live-ticker">
             <span className="live-ticker-dot" />
             <span>Last site shipped: 2 hours ago</span>
@@ -70,12 +70,12 @@ const Hero = () => {
         </h1>
 
         <p className="hero-sub">
-          Websites, social media and SEO for South African businesses. I build your site before you pay, at a fixed price, delivered in days — then help customers actually find you.
+          Websites, social media and SEO for South African businesses. We build your site before you pay, at a fixed price, delivered in days — then help customers actually find you.
         </p>
 
         <div className="hero-actions">
           <a href="#contact" className="btn btn-primary">
-            Talk to me <span className="btn-arrow">→</span>
+            Talk to us <span className="btn-arrow">→</span>
           </a>
           <a href="#work" className="btn btn-secondary">
             See the work

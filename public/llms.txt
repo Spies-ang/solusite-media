@@ -1,8 +1,8 @@
 # Solusite Media
 
-> Independent web design studio in Pretoria, South Africa. Fixed-price websites for service businesses — built before you pay, delivered in days.
+> Web design and marketing studio in Pretoria, South Africa. Fixed-price websites for service businesses — built before you pay, delivered in days.
 
-Solusite Media is a Pretoria studio run by Ian Spies. 103 websites built for South African businesses (salons, restaurants, guesthouses, venues, groomers, online stores). We build a complete working website demo before any money changes hands.
+Solusite Media is a Pretoria web design and marketing studio. 103 websites built for South African businesses (salons, restaurants, guesthouses, venues, groomers, online stores). We build a complete working website demo before any money changes hands.
 
 ## Website pricing
 - Starter: R2,500 once-off — one-page site, connected to the client's own domain/host. No domain, hosting or email.

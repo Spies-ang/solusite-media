@@ -8,7 +8,6 @@ const Nav = () => {
       <Link to="/" className="nav-brand" style={{ textDecoration: "none", color: "inherit" }}>
         <div className="nav-diamond" />
         <span>SOLUSITE MEDIA</span>
-        <span style={{ color: "var(--fg-faint)" }}>— Ian Spies</span>
       </Link>
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
         <Link to="/marketing" className="nav-cta">Marketing</Link>

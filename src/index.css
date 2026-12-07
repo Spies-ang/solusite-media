@@ -1043,3 +1043,7 @@ section[aria-label^="Notifications"] { padding: 0 !important; border: 0 !importa
 .hero { padding-top: 132px !important; }
 @media (max-width: 768px) { .hero { padding-top: 96px !important; } }
 @media (max-width: 640px) { .nav-contact { display: none; } }
+/* Pricing cards: keep content and buttons inside the card at every width */
+.pricing-card { padding: 40px 32px; min-width: 0; }
+.pricing-card .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; margin-top: auto; }
+.pricing-grid { align-items: stretch; }

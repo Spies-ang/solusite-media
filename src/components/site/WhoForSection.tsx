@@ -5,8 +5,8 @@ const WhoForSection = () => (
         <span>05 — Fit check</span>
       </div>
       <h2 className="section-heading">
-        I'm not for everyone.<br />
-        <em>Here's who I'm for.</em>
+        We're not for everyone.<br />
+        <em>Here's who we're for.</em>
       </h2>
 
       <div className="whofor-grid">
@@ -22,7 +22,7 @@ const WhoForSection = () => (
         <div className="whofor">
           <div className="whofor-head no">✕ This isn't for you if</div>
           <ul>
-            <li>You need a 50-page corporate website with a custom CMS — I build focused sites, not enterprise systems.</li>
+            <li>You need a 50-page corporate website with a custom CMS — we build focused sites, not enterprise systems.</li>
             <li>You want to <strong>manage the build</strong> in a project tool with weekly stand-ups.</li>
             <li>You're hoping to negotiate the price down — it's flat for a reason.</li>
             <li>You want something in a week that <strong>nobody has any control over</strong>. Good work takes a few days.</li>

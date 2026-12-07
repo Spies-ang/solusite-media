@@ -1,7 +1,7 @@
 const WhatsAppFloat = () => (
   <a
     className="wa-float"
-    href="https://wa.me/27662698553?text=Hi%20Ian%2C%20I'd%20like%20a%20free%20website%20demo"
+    href="https://wa.me/27662698553?text=Hi%20Solusite%20Media%2C%20I'd%20like%20a%20free%20website%20demo"
     target="_blank"
     rel="noopener"
     aria-label="Chat on WhatsApp"

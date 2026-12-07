@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 
 const waHref =
   "https://wa.me/27662698553?text=" +
-  encodeURIComponent("Hi Ian, I have a referral for Solusite Media.");
+  encodeURIComponent("Hi Solusite Media, I have a referral for Solusite Media.");
 
 const Referral = () => (
   <>
@@ -92,7 +92,7 @@ const Referral = () => (
             </a>
           </div>
           <p style={{ fontFamily: "var(--serif)", color: "var(--fg-dim)", fontSize: 16 }}>
-            Or WhatsApp me directly:{" "}
+            Or WhatsApp us directly:{" "}
             <a href={waHref} target="_blank" rel="noreferrer" style={{ color: "var(--fg)" }}>
               +27 66 269 8553
             </a>
