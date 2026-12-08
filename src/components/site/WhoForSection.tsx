@@ -24,8 +24,8 @@ const WhoForSection = () => (
           <ul>
             <li>You need a 50-page corporate website with a custom CMS. We build focused sites, not enterprise systems.</li>
             <li>You want to <strong>manage the build</strong> in a project tool with weekly stand-ups.</li>
-            <li>You're hoping to negotiate the price down. It's flat for a reason.</li>
-            <li>You want something in a week that <strong>nobody has any control over</strong>. Good work takes a few days.</li>
+            <li>You can't send us your photos, logo, or text. We need those to build the site.</li>
+            <li>You want a guaranteed number of sales by next month. Nobody can honestly promise that.</li>
           </ul>
         </div>
       </div>
