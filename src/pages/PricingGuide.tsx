@@ -210,7 +210,7 @@ const PricingGuide = () => (
               <div className="pricing-tag">Business · once-off</div>
               <div className="pricing-price">R8,500</div>
               <ul className="pricing-list">
-                <li>Up to 7 pages; pay R2,500 to start and the rest once you're happy</li>
+                <li>Multiple pages; pay R2,500 to start and the rest once you're happy</li>
                 <li>Free domain (.co.za) and hosting for a year</li>
                 <li>Professional email included</li>
                 <li>Two updates every month for 12 months</li>

@@ -18,7 +18,7 @@ const pricingOptions = [
     price: "R8,500",
     priceSub: "once-off · most popular",
     details: [
-      "Up to 7 pages, written and designed for your business",
+      "Multiple pages, written and designed for your business",
       "Free .co.za domain and hosting for a full year",
       "Professional email address included",
       "Two content updates every month for 12 months",
