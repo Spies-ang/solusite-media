@@ -1,17 +1,17 @@
 const reviews = [
   {
     quote:
-      "We were running everything off a Facebook page and losing enquiries every week. The Solusite team had a full demo site built before we had even spoken properly, and it looked better than sites costing ten times more. Bookings started coming through within the first month. Best business decision we made this year.",
+      "Honestly we were just using Facebook and missing messages all the time. They sent us a site before we even paid anything and it looked great. We get bookings through it now.",
     source: "Riverbend Function Venue",
   },
   {
     quote:
-      "What sold me was that the website already existed when Solusite called. No long briefs, no waiting around. They understood exactly what a driving school needs, set up our online booking, and had us live within days. Learners now find us on Google instead of only by word of mouth.",
+      "Quick and easy. They knew what a driving school needs, booking form and all. Learners actually find us on Google now.",
     source: "Cornerstone Driving Academy",
   },
   {
     quote:
-      "Solusite rebuilt our online presence from scratch and the difference has been night and day. The site is fast, it works perfectly on a phone, and clients keep telling us how professional it looks. Any small change we ask for gets handled the same day.",
+      "Very happy. The site works nicely on a phone and when I ask for a change it's usually done the same day.",
     source: "Thornhill Catering Co.",
   },
 ];
