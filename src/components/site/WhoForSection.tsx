@@ -24,8 +24,7 @@ const WhoForSection = () => (
           <ul>
             <li>You need a 50-page corporate website with a custom CMS. We build focused sites, not enterprise systems.</li>
             <li>You want to <strong>manage the build</strong> in a project tool with weekly stand-ups.</li>
-            <li>You can't send us your photos, logo, or text. We need those to build the site.</li>
-            <li>You want a guaranteed number of sales by next month. Nobody can honestly promise that.</li>
+            <li>You want us to shoot your content. For something like that, rather see our <a href="/marketing" className="whofor-link">marketing packages</a>.</li>
           </ul>
         </div>
       </div>

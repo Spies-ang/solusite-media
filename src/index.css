@@ -753,6 +753,15 @@ section {
   font-family: var(--display);
   font-weight: 400;
 }
+.whofor ul li a.whofor-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.whofor ul li a.whofor-link:hover {
+  color: var(--accent-glow);
+}
 
 /* ============ CONTACT SECTION ============ */
 #contact {
