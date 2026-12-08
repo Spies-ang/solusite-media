@@ -8,7 +8,7 @@ const pricingOptions = [
       "WhatsApp, call and email buttons built in",
       "Basic Google setup so you can be found",
       "Handed over and connected to the domain or host you choose",
-      "No domain, hosting or email included — perfect if you already have them",
+      "No domain, hosting or email included. Ideal if you already have them",
     ],
     cta: "Start small",
     href: "#contact",
@@ -48,7 +48,7 @@ const OfferSection = () => (
   <section id="offer">
     <div className="container">
       <h2 className="section-label">
-        <span>02 — Pricing</span>
+        <span>02 · Pricing</span>
       </h2>
 
       <div className="pricing-grid">

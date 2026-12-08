@@ -58,7 +58,7 @@ const WorkSection = () => {
     <section id="work">
       <div className="container">
         <h2 className="section-label" style={{ margin: 0 }}>
-          <span>04 — Recent work</span>
+          <span>04 · Recent work</span>
         </h2>
 
         <div className="work-intro">
@@ -67,7 +67,7 @@ const WorkSection = () => {
             <div className="work-count-label">Sites built for SA businesses</div>
           </div>
           <p className="work-intro-text">
-            Restaurants, salons, guesthouses, venues, groomers and online stores. A few recent ones below — each built as a complete working demo before the client paid a cent.
+            Restaurants, salons, guesthouses, venues, groomers and online stores. A few recent ones below. Each was built as a complete working demo before the client paid a cent.
           </p>
         </div>
 

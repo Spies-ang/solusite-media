@@ -70,7 +70,7 @@ const Hero = () => {
         </h1>
 
         <p className="hero-sub">
-          Websites, social media and SEO for South African businesses. We build your site before you pay, at a fixed price, delivered in days — then help customers actually find you.
+          Websites, social media and SEO for South African businesses. We build your site before you pay, at a fixed price, delivered in days, then help customers actually find you.
         </p>
 
         <div className="hero-actions">

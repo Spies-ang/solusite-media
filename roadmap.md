@@ -12,3 +12,4 @@
 - [x] Review regional pricing and correct pricing-guide inconsistencies
 - [x] Add secure enquiry form and verify stored submission
 - [x] Check all pages, SEO and security; publishing requested
+- [x] Refresh homepage sharing image, search metadata and long-dash copy

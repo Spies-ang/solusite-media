@@ -2,14 +2,14 @@ const ProcessSection = () => (
   <section id="process">
     <div className="container">
       <div className="section-label">
-        <span>03 — How it works</span>
+        <span>03 · How it works</span>
       </div>
       <h2 className="section-heading">
         We build it first.<br />
         <em>Then you decide.</em>
       </h2>
       <p className="section-lede">
-        Most developers quote, invoice, then build. We do it the other way round — you see a finished site before any money changes hands.
+        Most developers quote, invoice, then build. We do it the other way round. You see a finished site before any money changes hands.
       </p>
 
       <div className="process-grid">
@@ -30,8 +30,8 @@ const ProcessSection = () => (
         </div>
         <div className="process-step">
           <span className="process-num">04</span>
-          <h3>Live in 2–3 days</h3>
-          <p>Domain, hosting, email — all handled. You don't touch anything technical. It just works.</p>
+          <h3>Live in 2 to 3 days</h3>
+          <p>Domain, hosting and email, all handled. You don't touch anything technical. It just works.</p>
         </div>
       </div>
       <div className="section-cta">
