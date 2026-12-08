@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from "react";
 const works = [
   { num: "001", name: "DIFFERENT Activewear", tag: "Online Store · South Africa", url: "https://different-stock-clearance.lovable.app" },
   { num: "002", name: "Villa Barranco", tag: "Restaurant · Waterkloof", url: "https://villa-barranco-solusite.lovable.app" },
-  { num: "003", name: "Cutting Crew Hair Studio", tag: "Hair Salon · Riviera, Pretoria", url: "https://cutting-crew-solusite.lovable.app" },
-  { num: "004", name: "Ts Group Hatfield Apartments", tag: "Accommodation · Hatfield", url: "https://ts-group-hatfield-solusite.lovable.app" },
+  { num: "003", name: "Lisa Rorich Architects", tag: "Architecture Practice · Durban", url: "https://lisa-rorich-architects.lovable.app" },
+  { num: "004", name: "You Can Driving School", tag: "Driving School · South Africa", url: "https://youcan-driving-solusite.lovable.app" },
 ];
 
 const WorkItem = ({ w, previewsEnabled }: { w: typeof works[number]; previewsEnabled: boolean }) => {

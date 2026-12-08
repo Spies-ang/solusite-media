@@ -14,3 +14,4 @@
 - [x] Check all pages, SEO and security; publishing requested
 - [x] Refresh homepage sharing image, search metadata and long-dash copy
 - [x] Remove Pretoria from the homepage sharing image only
+- [x] Swap work examples 3 and 4 for older sites (Lisa Rorich Architects, You Can Driving School)
