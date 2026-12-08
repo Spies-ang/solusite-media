@@ -13,3 +13,4 @@
 - [x] Add secure enquiry form and verify stored submission
 - [x] Check all pages, SEO and security; publishing requested
 - [x] Refresh homepage sharing image, search metadata and long-dash copy
+- [x] Remove Pretoria from the homepage sharing image only
