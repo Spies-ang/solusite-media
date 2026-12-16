@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Google listing check for Pretoria businesses | Solusite Media</title>
+<meta name="description" content="Answer 8 quick questions and see what's costing your business calls on Google. Free, takes 2 minutes.">
+<meta property="og:title" content="Is your Google listing costing you calls? Free 2-minute check">
+<meta property="og:description" content="8 quick questions, an instant score and the fixes to make. By Solusite Media, Pretoria.">
+<style>
+:root{--ink:#14213d;--muted:#5b6475;--gold:#e9b949;--bg:#faf8f3;--card:#fff;--line:#e7e2d6;--good:#2e7d4f;--bad:#b3412f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:44px 0 48px}
+header h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:8px 0 12px}
+header p{color:#cfd6e4;font-size:18px;margin:0}
+.tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+main{padding:32px 0 56px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:inline-flex;align-items:center;gap:6px;margin-right:18px;cursor:pointer;font-size:16px}
+.q input{width:20px;height:20px}
+button,.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:17px;padding:14px 24px;border:0;border-radius:10px;cursor:pointer;text-decoration:none}
+#result{display:none;background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:22px;margin-top:22px}
+.score{font-size:44px;font-weight:800;margin:0}
+#fixes li{margin:8px 0}
+.muted{color:var(--muted);font-size:15px}
+footer{padding:24px 0;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">Free for Pretoria businesses</span>
+<h1>Is your Google listing costing you calls?</h1>
+<p>Answer 8 quick questions about your business on Google. You get a score and the exact fixes, right here. Takes 2 minutes, no sign-up.</p>
+</div></header>
+<main><div class="wrap">
+<p class="muted">Tip: search your business name on Google Maps on your phone, then answer from what you see.</p>
+<form id="check"></form>
+<button type="button" id="go">Show my score</button>
+<div id="result">
+<p class="muted">Your score</p>
+<p class="score" id="score"></p>
+<p id="verdict"></p>
+<h3>Your fixes, most important first</h3>
+<ol id="fixes"></ol>
+<p>Most of these take 10 minutes in the Google Business Profile app. If you'd rather we do them for you, we can sort the whole listing in a day for R750, including a QR card that asks happy customers for a review.</p>
+<a class="btn" id="cta" href="https://solusitemedia.co.za">Ask Solusite Media to do it</a>
+</div>
+</div></main>
+<footer>Solusite Media, Pretoria · websites and Google profiles for small businesses</footer>
+<script>
+// Set this to the Solusite business WhatsApp number (27 and no leading 0) to send the button to WhatsApp.
+var WA = "";
+var Q = [
+ ["Does Google show your opening hours, including holiday hours for December and January?", 15, "Add your hours and your December/January holiday hours. Google warns searchers when hours might be wrong, and many skip to the next business."],
+ ["Are there at least 10 photos, with some added in the last 3 months?", 15, "Add 10 or more recent photos: your shop front (so people find you), your work, your team. Listings with fresh photos get more clicks and calls."],
+ ["Have you replied to most of your Google reviews?", 15, "Reply to your reviews, good and bad, in one or two friendly lines. New customers read the replies, and it shows you're active."],
+ ["Do you have 20 or more reviews?", 10, "Ask happy customers for a review. A QR code at the till or on your invoice makes it one tap for them."],
+ ["Does your listing link to a working website?", 15, "Add a website link. Without one, people can't see your prices or services, and Google has less to show for your searches."],
+ ["Are your main services or products listed on the profile?", 10, "List your main services in the Services or Products section, in the words customers search for (for example \"geyser repair\", not just \"plumbing\")."],
+ ["Is there a WhatsApp, call or booking button that works?", 10, "Make sure the phone number is right and add a booking or WhatsApp link, so people can reach you in one tap."],
+ ["Does the description say what you do and which areas you serve?", 10, "Write a short description that says what you do and the suburbs you serve. It helps you show up for \"near me\" searches."]
+];
+var f=document.getElementById('check');
+Q.forEach(function(q,i){
+ var d=document.createElement('div');d.className='q';
+ d.innerHTML='<p>'+(i+1)+'. '+q[0]+'</p><label><input type="radio" name="q'+i+'" value="1"> Yes</label><label><input type="radio" name="q'+i+'" value="0"> No</label><label><input type="radio" name="q'+i+'" value="0"> Not sure</label>';
+ f.appendChild(d);
+});
+document.getElementById('go').onclick=function(){
+ var s=0,fx=[];
+ Q.forEach(function(q,i){var c=f.querySelector('input[name=q'+i+']:checked');
+  if(c&&c.value==='1')s+=q[1];else fx.push([q[1],q[2]]);});
+ fx.sort(function(a,b){return b[0]-a[0]});
+ document.getElementById('score').textContent=s+' / 100';
+ document.getElementById('verdict').textContent=s>=85?'Strong. A few small things left.':s>=60?'Decent, but you are likely losing some calls to the business above you.':'Your listing is probably costing you customers. The fixes below are quick.';
+ var ol=document.getElementById('fixes');ol.innerHTML='';
+ if(!fx.length){ol.innerHTML='<li>Nothing major. Keep adding photos and replying to reviews every month.</li>';}
+ fx.forEach(function(x){var li=document.createElement('li');li.textContent=x[1];ol.appendChild(li);});
+ var cta=document.getElementById('cta');
+ if(WA){cta.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Solusite Media, I did the free Google check and scored '+s+'/100. Can you help with my listing? My business is: ');cta.textContent='WhatsApp us your score';}
+ var r=document.getElementById('result');r.style.display='block';r.scrollIntoView({behavior:'smooth'});
+};
+</script>
+</body>
+</html>
