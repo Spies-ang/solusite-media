@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="af">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Reichel's | Photo &amp; Film</title>
+<meta name="description" content="Die Reichel's | Photo & Film. Dené & Danie Reichel. Troues, paartjies, formele en film, regoor Suid-Afrika.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Die Reichel's | Photo & Film">
+<meta property="og:description" content="Troues, paartjies, formele en film. Dené & Danie Reichel.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#646B4B;--olive-d:#4B5137;--sage:#B4BC9A;--sage-l:#D6DBC4;--cream:#EFE6D8;--paper:#F8F4EC;--ink:#2E3024;--muted:#6E705F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-weight:300}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.demo-bar{background:var(--olive-d);color:var(--cream);font-size:12.5px;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.demo-bar b{font-weight:600}
+header{position:sticky;top:0;z-index:40;background:rgba(248,244,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(100,107,75,.15)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo .n{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;color:var(--olive-d)}
+.logo .s{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-size:14px;color:var(--ink)}
+nav a:hover{color:var(--olive)}
+.btn{display:inline-block;background:var(--olive);color:var(--paper)!important;padding:12px 24px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;border:0;cursor:pointer;font-family:inherit;transition:background .2s}
+.btn:hover{background:var(--olive-d)}
+.btn.ghost{background:transparent;color:var(--paper)!important;border:1px solid rgba(248,244,236,.7)}
+.menu-t{display:none;background:none;border:0;font-size:26px;color:var(--olive-d);cursor:pointer}
+@media(max-width:860px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid var(--sage-l)}nav.open{display:flex}.menu-t{display:block}}
+.ph{position:relative;background:linear-gradient(135deg,var(--sage-l),var(--cream));overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;left:10px;bottom:10px;background:rgba(46,48,36,.72);color:#F8F4EC;font-size:11px;padding:4px 10px;border-radius:999px;letter-spacing:.02em;pointer-events:none}
+.note{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:10px}
+.note::before{content:"✎ ";font-style:normal}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:var(--paper)}
+.hero .ph{position:absolute;inset:0}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,48,36,.15) 0%,rgba(46,48,36,.65) 100%)}
+.hero .tag{top:16px;bottom:auto;left:auto;right:16px;z-index:2}
+.hero .wrap{position:relative;z-index:2;padding-bottom:90px;width:100%}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(48px,8vw,104px);margin:14px 0 18px;font-weight:400}
+.hero h1 i{font-style:italic;color:var(--sage-l)}
+.hero p{max-width:560px;font-size:18px;opacity:.95}
+.hero .ctas{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+section{padding:96px 0}
+.sec-h{text-align:center;max-width:640px;margin:0 auto 48px}
+.sec-h .eyebrow{color:var(--olive)}
+.sec-h h2{font-size:clamp(38px,5vw,56px);margin:10px 0 12px}
+.sec-h p{color:var(--muted)}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:transparent;border:1px solid var(--sage);color:var(--olive-d);padding:8px 18px;border-radius:999px;font-family:inherit;font-size:13px;cursor:pointer}
+.filters button.on{background:var(--olive);color:var(--paper);border-color:var(--olive)}
+.grid{columns:3 280px;column-gap:14px}
+.grid .ph{break-inside:avoid;margin-bottom:14px;border-radius:6px;cursor:zoom-in}
+.grid .ph.hide{display:none}
+.grid .ph img{transition:transform .6s}
+.grid .ph:hover img{transform:scale(1.04)}
+.h1x{aspect-ratio:3/4}.h2x{aspect-ratio:4/3}.h3x{aspect-ratio:1/1}
+.gal-note{text-align:center}
+.svc{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--paper);border-radius:8px;padding:30px 28px;border:1px solid rgba(100,107,75,.12)}
+.card .ic{width:44px;height:44px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;font-size:20px;margin-bottom:18px}
+.card h3{font-size:28px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--muted)}
+.card .pr{margin-top:14px;font-size:13px;color:var(--olive);font-weight:500}
+.ct{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-radius:10px;overflow:hidden;background:var(--olive-d);color:var(--paper)}
+.ct .ph{min-height:420px}
+.ct .txt{padding:56px 48px}
+.ct h2{font-size:clamp(36px,4.5vw,52px);margin:12px 0 16px}
+.ct ul{list-style:none;margin:22px 0 28px}
+.ct li{padding:12px 0;border-bottom:1px solid rgba(248,244,236,.18);display:flex;justify-content:space-between;gap:12px}
+.ct .btn{background:var(--sage);color:var(--ink)!important}
+.ct .note{color:var(--sage-l)}
+@media(max-width:860px){.ct{grid-template-columns:1fr}.ct .ph{min-height:280px}.ct .txt{padding:36px 26px}}
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.about .ph{aspect-ratio:4/5;border-radius:8px}
+.about h2{font-size:clamp(38px,5vw,56px);margin:10px 0 18px}
+.about p{margin-bottom:14px;color:#45473a}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.socials a{font-size:13px;border:1px solid var(--sage);padding:7px 14px;border-radius:999px;text-decoration:none;color:var(--olive-d)}
+@media(max-width:860px){.about{grid-template-columns:1fr;gap:32px}}
+.quotes{background:var(--sage-l)}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.q{background:var(--paper);padding:30px;border-radius:8px}
+.q p{font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic;line-height:1.35;margin-bottom:16px}
+.q span{font-size:13px;color:var(--muted)}
+.guide{text-align:center;background:var(--cream);border-radius:10px;padding:56px 28px}
+.guide h2{font-size:clamp(34px,4.5vw,48px);margin:10px 0 12px}
+.guide p{color:var(--muted);max-width:520px;margin:0 auto 24px}
+.form-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+.form-wrap h2{font-size:clamp(38px,5vw,56px);margin:10px 0 16px}
+.form-wrap .lead{color:var(--muted);margin-bottom:22px}
+form{background:#fff;border-radius:10px;padding:34px;border:1px solid rgba(100,107,75,.15);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .full{grid-column:1/-1}
+label{font-size:12.5px;letter-spacing:.04em;color:var(--olive-d);font-weight:500;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #d9d6c8;border-radius:6px;font-family:inherit;font-size:15px;background:var(--paper);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-color:var(--sage)}
+textarea{min-height:120px;resize:vertical}
+.ok{display:none;grid-column:1/-1;background:var(--sage-l);padding:16px;border-radius:6px;font-size:14px}
+@media(max-width:860px){.form-wrap{grid-template-columns:1fr;gap:28px}form{grid-template-columns:1fr;padding:24px}}
+footer{background:var(--ink);color:#cfd2bf;padding:48px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .logo .n{color:var(--paper)}
+.lb{position:fixed;inset:0;background:rgba(20,21,15,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:90vh;border-radius:4px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><b>Voorbeeld-webwerf</b> deur Solusite Media vir Die Reichel's · Foto's en sommige teks is plekhouers wat ons met julle eie werk en woorde vervang.</div>
+
+<header>
+  <div class="wrap">
+    <a href="#tuis" class="logo"><span class="n">Die Reichel's</span><span class="s">Photo &amp; Film</span></a>
+    <button class="menu-t" aria-label="Kieslys" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <a href="#galery">Galery</a>
+      <a href="#dienste">Wat ons doen</a>
+      <a href="#kaapstad">Kaapstad</a>
+      <a href="#oor-ons">Oor ons</a>
+      <a href="#navraag" class="btn">Stuur 'n navraag</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="tuis" style="padding:0">
+  <div class="ph"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=80" alt="Bruidspaar" onerror="this.remove()"><span class="tag">Voorbeeldfoto · julle eie hoofbeeld kom hier</span></div>
+  <div class="wrap">
+    <div class="eyebrow">Dené &amp; Danie Reichel · Photo &amp; Film</div>
+    <h1>Julle storie,<br><i>in foto en film.</i></h1>
+    <p>Troues, paartjies, formele dansies en alles tussenin. Eg, warm en tydloos vasgevang, regoor Suid-Afrika.</p>
+    <div class="ctas"><a href="#navraag" class="btn">Bespreek julle datum</a><a href="#galery" class="btn ghost">Sien ons werk</a></div>
+  </div>
+</section>
+
+<section id="galery">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div class="eyebrow">Galery</div>
+      <h2>Oomblikke wat bly</h2>
+      <p>'n Klein greep uit ons werk. Klik op 'n foto om dit groot te sien.</p>
+    </div>
+    <div class="filters">
+      <button class="on" data-f="alle">Alles</button>
+      <button data-f="troue">Troues</button>
+      <button data-f="paartjie">Paartjies</button>
+      <button data-f="formeel">Formele</button>
+      <button data-f="film">Film</button>
+    </div>
+    <div class="grid" id="grid">
+      <div class="ph h1x" data-c="troue"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=80" alt="Troue" onerror="this.remove()"><span class="tag">Voorbeeld · troue</span></div>
+      <div class="ph h2x" data-c="paartjie"><img loading="lazy" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80" alt="Paartjie" onerror="this.remove()"><span class="tag">Voorbeeld · paartjie</span></div>
+      <div class="ph h3x" data-c="troue"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Troue" onerror="this.remove()"><span class="tag">Voorbeeld · troue</span></div>
+      <div class="ph h1x" data-c="formeel"><img loading="lazy" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=80" alt="Formele portret" onerror="this.remove()"><span class="tag">Voorbeeld · formeel</span></div>
+      <div class="ph h2x" data-c="film"><img loading="lazy" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=80" alt="Film agter die skerms" onerror="this.remove()"><span class="tag">Voorbeeld · film</span></div>
+      <div class="ph h1x" data-c="paartjie"><img loading="lazy" src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80" alt="Paartjie" onerror="this.remove()"><span class="tag">Voorbeeld · paartjie</span></div>
+      <div class="ph h3x" data-c="troue"><img loading="lazy" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80" alt="Troue" onerror="this.remove()"><span class="tag">Voorbeeld · troue</span></div>
+      <div class="ph h2x" data-c="troue"><img loading="lazy" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Troue-onthaal" onerror="this.remove()"><span class="tag">Voorbeeld · troue</span></div>
+      <div class="ph h1x" data-c="film"><img loading="lazy" src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=900&q=80" alt="Kamera" onerror="this.remove()"><span class="tag">Voorbeeld · film</span></div>
+    </div>
+    <p class="note gal-note">Voorbeeld-galery: hierdie foto's is plekhouers. Julle eie galerye (troues, Potch Formals, paartjies) en video's kom hier.</p>
+  </div>
+</section>
+
+<section class="svc" id="dienste">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div class="eyebrow">Wat ons doen</div>
+      <h2>Foto en film, met hart</h2>
+      <p>Twee mense, twee kameras, een storie. Ons werk saam sodat julle elke oomblik in foto's én op film het.</p>
+    </div>
+    <div class="cards">
+      <div class="card rv"><div class="ic">💍</div><h3>Troues</h3><p>Van die voorbereidings tot die laaste dans. Foto's, 'n film, of albei.</p><div class="pr">Pakkette op navraag</div></div>
+      <div class="card rv"><div class="ic">🌾</div><h3>Paartjies &amp; verlowings</h3><p>Ontspanne sessies buite in die natuur, by sonsondergang of op julle plek.</p><div class="pr">Pakkette op navraag</div></div>
+      <div class="card rv"><div class="ic">✨</div><h3>Potch Formals</h3><p>Matriekafskeide en formele dansies. Glans, pret en foto's om te hou.</p><div class="pr">Pakkette op navraag</div></div>
+      <div class="card rv"><div class="ic">🎬</div><h3>Film</h3><p>Kort, filmiese video's van julle dag om weer en weer te kyk en te deel.</p><div class="pr">Pakkette op navraag</div></div>
+      <div class="card rv"><div class="ic">📷</div><h3>Werkswinkels</h3><p>Leer van ons: fotografie, lig en hoe om mense gemaklik voor die kamera te kry.</p><div class="pr">Datums op navraag</div></div>
+      <div class="card rv"><div class="ic">🤍</div><h3>Bruidsgids</h3><p>Ons gids vir bruide: wenke vir julle dag, tydlyne en wat om te verwag.</p><div class="pr">Vra vir 'n kopie</div></div>
+    </div>
+    <p class="note" style="text-align:center;margin-top:26px">Voorbeeldteks gebaseer op julle Instagram. Ons pas dit aan met julle eie pakkette en pryse, of ons los pryse uit as julle verkies.</p>
+  </div>
+</section>
+
+<section id="kaapstad">
+  <div class="wrap">
+    <div class="ct rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=1200&q=80" alt="Kaapstad" onerror="this.remove()"><span class="tag">Voorbeeldfoto · Kaapstad</span></div>
+      <div class="txt">
+        <div class="eyebrow">Mini-sessies · Kaapstad</div>
+        <h2>17 &amp; 18 Februarie 2027</h2>
+        <p>Ons is in die Kaap! Bespreek 'n mini-sessie vir julle as paartjie of gesin. Net 6 plekke beskikbaar.</p>
+        <ul>
+          <li><span>17 Feb · Kirstenbosch Botaniese Tuin</span><span>3 plekke</span></li>
+          <li><span>18 Feb · Bloubergstrand</span><span>3 plekke</span></li>
+        </ul>
+        <a href="#navraag" class="btn" onclick="setType('Kaapstad mini-sessie')">Bespreek 'n plek</a>
+        <p class="note">Van julle Instagram-plasing geneem. So 'n blok werk goed vir elke nuwe toer of spesiale aanbod.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oor-ons" style="padding-top:20px">
+  <div class="wrap about">
+    <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=80" alt="Dené en Danie" onerror="this.remove()"><span class="tag">Plekhouer · julle eie foto van Dené &amp; Danie</span></div>
+    <div class="rv">
+      <div class="eyebrow" style="color:var(--olive)">Oor ons</div>
+      <h2>Hallo, ons is Dené &amp; Danie</h2>
+      <p>Ons is 'n man-en-vrou-span wat lief is vir mense, lig en eerlike oomblikke. Dené en Danie werk saam aan elke sessie, sodat julle nie net mooi foto's kry nie, maar ook die gevoel van die dag op film.</p>
+      <p>Ons is 'n bietjie plaas en 'n bietjie stad. Volg ook ons landbou- en toerusting-bladsye hieronder.</p>
+      <p class="note">Voorbeeldteks: julle eie storie, in julle eie woorde, kom hier.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/reichel_photoandfilm/" target="_blank" rel="noopener">Instagram · @reichel_photoandfilm</a>
+        <a href="https://www.instagram.com/reichel_agri_bemark/" target="_blank" rel="noopener">Agri · @reichel_agri_bemark</a>
+        <a href="https://www.instagram.com/reichel_collective/" target="_blank" rel="noopener">Gear · @reichel_collective</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quotes">
+  <div class="wrap">
+    <div class="sec-h rv"><div class="eyebrow">Wat ons kliënte sê</div><h2>Lieflike woorde</h2></div>
+    <div class="qs">
+      <div class="q rv"><p>"Ons het elke oomblik weer beleef toe ons die film gekyk het. Dankie!"</p><span>Voorbeeld-getuienis · bruid</span></div>
+      <div class="q rv"><p>"So ontspanne en snaaks. Ons het skaars agtergekom daar is 'n kamera."</p><span>Voorbeeld-getuienis · paartjie</span></div>
+      <div class="q rv"><p>"Die mooiste afskeidfoto's. Ma het gehuil!"</p><span>Voorbeeld-getuienis · formele dans</span></div>
+    </div>
+    <p class="note" style="text-align:center;margin-top:24px">Plekhouers: julle regte Google- of Facebook-resensies kom hier.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="guide rv">
+      <div class="eyebrow" style="color:var(--olive)">Bruidsgids</div>
+      <h2>Beplan julle troue? Kry ons gids.</h2>
+      <p>Laat weet ons en ons stuur vir julle ons bruidsgids met wenke, 'n voorbeeld-tydlyn en wat om op die dag te verwag.</p>
+      <a href="#navraag" class="btn" onclick="setType('Troue')">Vra vir die bruidsgids</a>
+      <p class="note">Voorbeeld: hier kan julle eie bruidsgids as aflaai-PDF kom.</p>
+    </div>
+  </div>
+</section>
+
+<section id="navraag">
+  <div class="wrap form-wrap">
+    <div class="rv">
+      <div class="eyebrow" style="color:var(--olive)">Navraag</div>
+      <h2>Kom ons gesels</h2>
+      <p class="lead">Vertel ons van julle dag of sessie. Ons kom so gou moontlik terug na julle met beskikbaarheid en pakkette.</p>
+      <p style="font-size:15px">Of stuur vir ons 'n boodskap op <a href="https://www.instagram.com/reichel_photoandfilm/" target="_blank" rel="noopener">Instagram</a>.</p>
+      <p class="note">Op julle regte webwerf kom elke navraag direk na julle e-pos of WhatsApp.</p>
+    </div>
+    <form onsubmit="return sendDemo(event)">
+      <div><label for="n">Naam</label><input id="n" required placeholder="Julle name"></div>
+      <div><label for="s">Selfoon</label><input id="s" type="tel" placeholder="082 000 0000"></div>
+      <div class="full"><label for="e">E-pos</label><input id="e" type="email" required placeholder="naam@voorbeeld.co.za"></div>
+      <div><label for="t">Tipe sessie</label><select id="t"><option>Troue</option><option>Paartjie / verlowing</option><option>Potch Formals / matriekafskeid</option><option>Film</option><option>Kaapstad mini-sessie</option><option>Werkswinkel</option><option>Iets anders</option></select></div>
+      <div><label for="d">Datum</label><input id="d" type="date"></div>
+      <div class="full"><label for="p">Plek / venue</label><input id="p" placeholder="Waar gaan dit wees?"></div>
+      <div class="full"><label for="m">Boodskap</label><textarea id="m" placeholder="Vertel ons meer..."></textarea></div>
+      <div class="full"><button class="btn" type="submit">Stuur navraag</button></div>
+      <div class="ok" id="ok">Dankie! Dit is 'n voorbeeld-webwerf, so niks is gestuur nie. Op julle regte webwerf gaan hierdie navraag direk na julle toe.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#tuis" class="logo"><span class="n">Die Reichel's</span><span class="s">Photo &amp; Film</span></a>
+    <div>Dené &amp; Danie Reichel · Regoor Suid-Afrika</div>
+    <div style="font-size:12.5px;opacity:.8">Voorbeeld-webwerf deur Solusite Media · solusitemedia.co.za</div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
+
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  const f=b.dataset.f;document.querySelectorAll('#grid .ph').forEach(p=>p.classList.toggle('hide',f!=='alle'&&p.dataset.c!==f));
+});
+document.querySelectorAll('#grid .ph').forEach(p=>p.onclick=()=>{const i=p.querySelector('img');if(!i)return;const lb=document.getElementById('lb');lb.querySelector('img').src=i.src.replace('w=900','w=1800');lb.classList.add('on')});
+function setType(v){const s=document.getElementById('t');for(const o of s.options)if(o.text===v)s.value=o.value}
+function sendDemo(e){e.preventDefault();document.getElementById('ok').style.display='block';return false}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
