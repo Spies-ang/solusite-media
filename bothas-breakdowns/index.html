@@ -17,5 +17,6 @@
   </head>
   <body>
     <div id="root"></div>
+  <script>(function(){function f(){document.querySelectorAll("#root span,#root p").forEach(function(e){if(/Google reviews/.test(e.textContent)&&!e.dataset.h){e.dataset.h=1;var p=e.parentElement;if(e.tagName==="P"){p=p.parentElement&&p.children.length<=3?p:p;}p.style.display="none";}});}new MutationObserver(f).observe(document.documentElement,{childList:true,subtree:true});f();})();</script>
   </body>
 </html>
