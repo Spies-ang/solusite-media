@@ -1,13 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 
-const works = [
-  { num: "001", name: "DIFFERENT Activewear", tag: "Online Store · South Africa", url: "https://different-stock-clearance.lovable.app" },
-  { num: "002", name: "Villa Barranco", tag: "Restaurant · Waterkloof", url: "https://villa-barranco-solusite.lovable.app" },
-  { num: "003", name: "Lisa Rorich Architects", tag: "Architecture Practice · Durban", url: "https://lisa-rorich-architects.lovable.app" },
-  { num: "004", name: "You Can Driving School", tag: "Driving School · South Africa", url: "https://youcan-driving-solusite.lovable.app" },
+type Work = { num: string; name: string; tag: string; url: string };
+
+// 001, 004 and 006 are made-up businesses. Never describe this list as clients.
+const works: Work[] = [
+  { num: "001", name: "Marlow Building Co.", tag: "Builder", url: "https://solusite-builders.lovable.app" },
+  { num: "002", name: "Pro Car Wash", tag: "Car wash", url: "https://aqua-gloss-gateway.lovable.app" },
+  { num: "003", name: "La Belle", tag: "Hair and beauty", url: "https://labellebloom.lovable.app" },
+  { num: "004", name: "Brightside Home Cleaning", tag: "Home cleaning", url: "https://solusite-home-care.lovable.app" },
+  { num: "005", name: "ZAK", tag: "Online store", url: "https://zaksa.lovable.app" },
+  { num: "006", name: "Studio Alder", tag: "Hair salon", url: "https://solusite-salon.lovable.app" },
 ];
 
-const WorkItem = ({ w, previewsEnabled }: { w: typeof works[number]; previewsEnabled: boolean }) => {
+const WorkItem = ({ w, previewsEnabled }: { w: Work; previewsEnabled: boolean }) => {
   const [hovered, setHovered] = useState(false);
   const hoverTimer = useRef<number | null>(null);
 
@@ -63,11 +68,11 @@ const WorkSection = () => {
 
         <div className="work-intro">
           <div>
-            <div className="work-count">103</div>
+            <div className="work-count">300+</div>
             <div className="work-count-label">Sites built for SA businesses</div>
           </div>
           <p className="work-intro-text">
-            Restaurants, salons, guesthouses, venues, groomers and online stores. A few recent ones below. Each was built as a complete working demo before the client paid a cent.
+            Builders, salons, car washes, cleaners and online stores. Open any of these to see how it works. Some use made-up business names.
           </p>
         </div>
 
