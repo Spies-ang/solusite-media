@@ -1,18 +1,19 @@
 /* Ad landing page, /websites. Scoped to .ws; written for phones first. */
 .ws { position: relative; z-index: 3; max-width: 1180px; margin: 0 auto; padding: 0 18px 120px; }
-.ws-top { padding: 22px 0 28px; }
+.ws-top { padding: 18px 0 20px; }
 .ws-brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; }
 .ws-brand i { width: 13px; height: 13px; background: var(--accent); transform: rotate(45deg); }
-.ws h1 { margin-top: 24px; font-size: clamp(42px, 12vw, 92px); line-height: 0.98; font-weight: 700; letter-spacing: -0.035em; text-wrap: balance; }
+.ws h1 { margin-top: 18px; font-size: clamp(42px, 12vw, 92px); line-height: 0.98; font-weight: 700; letter-spacing: -0.035em; text-wrap: balance; }
 .ws h1 em { font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -0.01em; color: var(--accent); }
-.ws-price { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 22px; font-size: 22px; font-weight: 600; }
+.ws-price { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 16px; font-size: 22px; font-weight: 600; }
 .ws-price s { color: var(--fg-dim); text-decoration-color: var(--coral); text-decoration-thickness: 3px; }
 .ws-price strong { font-size: 40px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; color: var(--accent); }
 .ws-sale { background: var(--coral); color: var(--accent-ink); font-size: 15px; font-weight: 700; padding: 3px 11px; border-radius: 7px; }
 .ws-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.ws-small { margin-top: 8px; font-size: 16px; color: var(--fg-dim); }
-.ws-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 20px; padding: 26px 0 18px; border-top: 1px solid var(--line-strong); }
+.ws-small { margin-top: 6px; font-size: 15px; color: var(--fg-dim); }
+.ws-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 20px; padding: 18px 0 14px; border-top: 1px solid var(--line-strong); }
 .ws h2 { font-size: clamp(27px, 4vw, 44px); line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; }
+.ws-head h2 { font-size: clamp(23px, 7vw, 44px); white-space: nowrap; }
 .ws-head p { color: var(--fg-dim); }
 .ws-grid { list-style: none; display: grid; gap: 34px; }
 .ws-card a { display: block; color: inherit; text-decoration: none; }
@@ -31,6 +32,9 @@
 @media (min-width: 768px) {
   .ws { padding: 0 32px 150px; }
   .ws-top { padding: 34px 0 44px; }
+  .ws h1 { margin-top: 26px; }
+  .ws-head { padding: 28px 0 22px; }
+  .ws-small { font-size: 17px; }
   .ws h1 { max-width: 900px; }
   .ws-grid { grid-template-columns: 1fr 1fr; gap: 44px 30px; }
   .ws-card a:hover img { transform: scale(1.025); }
