@@ -21,8 +21,7 @@
 .ws-shot img { display: block; width: 100%; height: auto; transition: transform 0.6s ease; }
 .ws-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; }
 .ws-meta b { display: block; font-size: 20px; line-height: 1.2; font-weight: 700; }
-.ws-meta small { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; margin-top: 4px; font-size: 15px; color: var(--fg-dim); }
-.ws-tag { font-size: 13px; line-height: 1.5; padding: 0 8px; border: 1px solid var(--line-strong); border-radius: 6px; color: var(--fg); }
+.ws-meta small { display: block; margin-top: 4px; font-size: 15px; color: var(--fg-dim); }
 .ws-open { flex: none; padding: 9px 16px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 16px; font-weight: 600; }
 .ws a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 16px; }
 .ws-end { margin-top: 56px; padding-top: 34px; border-top: 1px solid var(--line-strong); }

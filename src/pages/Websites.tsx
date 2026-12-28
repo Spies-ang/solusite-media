@@ -21,17 +21,17 @@ const WHATSAPP =
   "https://wa.me/27662698553?text=" +
   encodeURIComponent("Hi Solusite, I saw your websites page and I want one for my business. My business is: ");
 
-type Site = { name: string; kind: string; url: string; wide: string; tall?: string; tag?: string };
+type Site = { name: string; kind: string; url: string; wide: string; tall?: string };
 
 const sites: Site[] = [
-  { name: "Marlow Building Co.", kind: "Builder", url: "https://solusite-builders.lovable.app", wide: buildersWide, tall: buildersTall, tag: "Design sample" },
+  { name: "Marlow Building Co.", kind: "Builder", url: "https://solusite-builders.lovable.app", wide: buildersWide, tall: buildersTall },
   { name: "Pro Car Wash", kind: "Car wash", url: "https://aqua-gloss-gateway.lovable.app", wide: proWide, tall: proTall },
   { name: "La Belle", kind: "Hair and beauty salon", url: "https://labellebloom.lovable.app", wide: labelleWide, tall: labelleTall },
-  { name: "Kestrel Auto Care", kind: "Car detailing", url: "https://solusite-cars.lovable.app", wide: carsWide, tall: carsTall, tag: "Design sample" },
-  { name: "Brightside Home Cleaning", kind: "Home services", url: "https://solusite-home-care.lovable.app", wide: homeWide, tall: homeTall, tag: "Design sample" },
-  { name: "Studio Alder", kind: "Hair salon", url: "https://solusite-salon.lovable.app", wide: salonWide, tall: salonTall, tag: "Design sample" },
-  { name: "ZAK", kind: "Online shop", url: "https://zaksa.lovable.app", wide: zakWide, tag: "Our own shop" },
-  { name: "Solusite Media", kind: "Web design studio", url: "https://solusitemedia.co.za", wide: solusiteWide, tag: "Our own site" },
+  { name: "Kestrel Auto Care", kind: "Car detailing", url: "https://solusite-cars.lovable.app", wide: carsWide, tall: carsTall },
+  { name: "Brightside Home Cleaning", kind: "Home services", url: "https://solusite-home-care.lovable.app", wide: homeWide, tall: homeTall },
+  { name: "Studio Alder", kind: "Hair salon", url: "https://solusite-salon.lovable.app", wide: salonWide, tall: salonTall },
+  { name: "ZAK", kind: "Online shop", url: "https://zaksa.lovable.app", wide: zakWide },
+  { name: "Solusite Media", kind: "Web design studio", url: "https://solusitemedia.co.za", wide: solusiteWide },
 ];
 
 const Price = () => (
@@ -89,10 +89,7 @@ const Websites = () => (
             <span className="ws-meta">
               <span>
                 <b>{s.name}</b>
-                <small>
-                  {s.kind}
-                  {s.tag && <span className="ws-tag">{s.tag}</span>}
-                </small>
+                <small>{s.kind}</small>
               </span>
               <span className="ws-open">
                 Open <span aria-hidden="true">↗</span>

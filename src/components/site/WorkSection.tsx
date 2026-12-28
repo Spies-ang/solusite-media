@@ -72,7 +72,7 @@ const WorkSection = () => {
             <div className="work-count-label">Sites built for SA businesses</div>
           </div>
           <p className="work-intro-text">
-            Builders, salons, car washes, cleaners and online stores. Open any of these to see how it works. Some use made-up business names.
+            Builders, salons, car washes, cleaners and online stores. Open any of these to see how it works.
           </p>
         </div>
 
