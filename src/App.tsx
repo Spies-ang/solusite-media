@@ -8,6 +8,7 @@ import NotFound from "./pages/NotFound.tsx";
 import Referral from "./pages/Referral.tsx";
 import PricingGuide from "./pages/PricingGuide.tsx";
 import Marketing from "./pages/Marketing.tsx";
+import Websites from "./pages/Websites.tsx";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
         <Route path="/referral" element={<Referral />} />
           <Route path="/pricing-guide" element={<PricingGuide />} />
           <Route path="/marketing" element={<Marketing />} />
+          <Route path="/websites" element={<Websites />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
